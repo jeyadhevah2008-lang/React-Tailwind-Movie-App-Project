@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <radialGradient id="blast" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="22%" stop-color="#fb923c"/>
+      <stop offset="48%" stop-color="#c2410c"/>
+      <stop offset="76%" stop-color="#431407"/>
+      <stop offset="100%" stop-color="#09070a"/>
+    </radialGradient>
+    <linearGradient id="sparks" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#fef08a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="600" height="900" fill="url(#blast)"/>
+  <!-- Fireball rings -->
+  <circle cx="300" cy="400" r="175" fill="#ea580c" opacity="0.45" filter="url(#glow)"/>
+  <circle cx="300" cy="390" r="110" fill="#fde047" opacity="0.65" filter="url(#glow)"/>
+  <!-- Cloud stem -->
+  <path d="M240,680 Q255,540 235,440 L365,440 Q345,540 360,680 Z" fill="#1c0b05" opacity="0.72"/>
+  <ellipse cx="300" cy="380" rx="185" ry="95" fill="#7c2d12" opacity="0.48" filter="url(#glow)"/>
+  <!-- Subtle atomic orbital rings -->
+  <g stroke="#fed7aa" stroke-width="1.2" fill="none" opacity="0.24">
+    <ellipse cx="300" cy="390" rx="220" ry="66" transform="rotate(-24 300 390)"/>
+    <ellipse cx="300" cy="390" rx="220" ry="66" transform="rotate(24 300 390)"/>
+    <ellipse cx="300" cy="390" rx="220" ry="66" transform="rotate(90 300 390)"/>
+  </g>
+  <!-- Desert horizon -->
+  <path d="M0,690 L130,665 L240,685 L370,668 L490,680 L600,660 L600,900 L0,900 Z" fill="#0d0706"/>
+  <!-- Scientist silhouette with fedora -->
+  <g transform="translate(260,555)" fill="#050404">
+    <ellipse cx="40" cy="24" rx="34" ry="5"/>
+    <path d="M18,22 Q20,2 40,2 Q60,2 62,22 Z"/>
+    <rect x="28" y="25" width="24" height="24" rx="10"/>
+    <path d="M10,56 Q40,44 70,56 L84,185 L-4,185 Z"/>
+  </g>
+  <!-- Embers -->
+  <circle cx="145" cy="540" r="3" fill="#fef08a" opacity="0.8"/>
+  <circle cx="460" cy="490" r="2.5" fill="#fdba74" opacity="0.75"/>
+  <circle cx="195" cy="310" r="2" fill="#fef08a" opacity="0.65"/>
+  <circle cx="435" cy="295" r="2.8" fill="#fb923c" opacity="0.8"/>
+  <circle cx="320" cy="215" r="2" fill="#fde047" opacity="0.7"/>
+  <circle cx="95" cy="625" r="2.2" fill="#fdba74" opacity="0.75"/>
+  <circle cx="515" cy="610" r="1.8" fill="#fef08a" opacity="0.65"/>
+</svg>

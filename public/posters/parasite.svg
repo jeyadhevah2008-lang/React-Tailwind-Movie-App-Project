@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="psky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="48%" stop-color="#6ee7b7"/>
+      <stop offset="52%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#040807"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#15803d"/>
+      <stop offset="100%" stop-color="#052e16"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#psky)"/>
+  <!-- Minimalist modernist glass mansion upper half -->
+  <rect x="65" y="135" width="470" height="190" fill="#111827"/>
+  <rect x="95" y="160" width="410" height="135" fill="#ecfdf5" opacity="0.9"/>
+  <!-- Architectural black frame mullions -->
+  <rect x="235" y="160" width="12" height="135" fill="#111827"/>
+  <rect x="375" y="160" width="12" height="135" fill="#111827"/>
+  <rect x="55" y="315" width="490" height="24" fill="#1f2937"/>
+  <!-- Lawn dividing the two worlds -->
+  <rect x="0" y="339" width="600" height="175" fill="url(#grass)"/>
+  <!-- Stark horizontal horizon slice -->
+  <rect x="0" y="510" width="600" height="390" fill="#070a09"/>
+  <!-- Descending concrete basement stairs -->
+  <g fill="#18201d">
+    <rect x="130" y="520" width="340" height="30"/>
+    <rect x="155" y="562" width="290" height="28"/>
+    <rect x="180" y="602" width="240" height="26"/>
+    <rect x="205" y="640" width="190" height="24"/>
+    <rect x="230" y="676" width="140" height="22"/>
+    <rect x="255" y="710" width="90" height="20"/>
+  </g>
+  <!-- Dramatic silhouette shadow standing at the threshold with censor-bar motif -->
+  <g transform="translate(278,395)" fill="#050806">
+    <circle cx="22" cy="18" r="14"/>
+    <rect x="2" y="12" width="40" height="11" fill="#020303"/>
+    <path d="M0,40 Q22,30 44,40 L48,116 L-4,116 Z"/>
+  </g>
+  <!-- Subtle warm amber shaft leaking up from basement -->
+  <polygon points="260,725 340,725 460,510 140,510" fill="#fbbf24" opacity="0.09"/>
+</svg>

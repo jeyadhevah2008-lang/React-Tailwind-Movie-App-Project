@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="svbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="42%" stop-color="#be185d"/>
+      <stop offset="72%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <radialGradient id="portal" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.7"/>
+      <stop offset="38%" stop-color="#ec4899" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#22d3ee" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#3b0764" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="pblur"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <rect width="600" height="900" fill="url(#svbg)"/>
+  <circle cx="300" cy="430" r="240" fill="url(#portal)"/>
+  <!-- Multiverse glitch rings -->
+  <g fill="none" opacity="0.55">
+    <ellipse cx="300" cy="430" rx="220" ry="220" stroke="#22d3ee" stroke-width="5" stroke-dasharray="60 22"/>
+    <ellipse cx="308" cy="422" rx="185" ry="185" stroke="#fef08a" stroke-width="3" stroke-dasharray="40 30"/>
+    <ellipse cx="292" cy="438" rx="150" ry="150" stroke="#f43f5e" stroke-width="4" stroke-dasharray="80 28"/>
+  </g>
+  <!-- Upside-down skyline from top -->
+  <g fill="#090717" opacity="0.92">
+    <rect x="0" y="0" width="75" height="260"/>
+    <rect x="80" y="0" width="55" height="190"/>
+    <rect x="145" y="0" width="60" height="145"/>
+    <rect x="395" y="0" width="65" height="175"/>
+    <rect x="465" y="0" width="55" height="230"/>
+    <rect x="525" y="0" width="75" height="290"/>
+  </g>
+  <!-- Dynamic web lines radiating from center -->
+  <g stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5">
+    <line x1="300" y1="430" x2="0" y2="90"/>
+    <line x1="300" y1="430" x2="600" y2="110"/>
+    <line x1="300" y1="430" x2="0" y2="680"/>
+    <line x1="300" y1="430" x2="600" y2="720"/>
+    <line x1="300" y1="430" x2="180" y2="900"/>
+    <line x1="300" y1="430" x2="430" y2="900"/>
+  </g>
+  <!-- Falling figure silhouette -->
+  <g transform="translate(300,435) rotate(165)" fill="#050311">
+    <circle cx="0" cy="-38" r="14"/>
+    <path d="M-12,-22 Q0,-26 12,-22 L20,28 L6,30 L2,8 L-4,32 L-16,28 Z"/>
+    <!-- Expressive glowing eyes -->
+    <polygon points="-8,-41 -2,-36 -7,-33" fill="#ffffff"/>
+    <polygon points="8,-41 2,-36 7,-33" fill="#ffffff"/>
+  </g>
+  <!-- Paint splatter accents -->
+  <circle cx="135" cy="600" r="18" fill="#22d3ee" opacity="0.65"/>
+  <circle cx="480" cy="610" r="24" fill="#fef08a" opacity="0.5"/>
+  <circle cx="170" cy="660" r="9" fill="#f43f5e" opacity="0.8"/>
+  <circle cx="450" cy="540" r="11" fill="#a855f7" opacity="0.75"/>
+  <!-- Bottom foreground skyline -->
+  <g fill="#070512">
+    <rect x="0" y="750" width="90" height="150"/>
+    <rect x="105" y="790" width="70" height="110"/>
+    <rect x="430" y="785" width="75" height="115"/>
+    <rect x="515" y="735" width="85" height="165"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="arsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="45%" stop-color="#94a3b8"/>
+      <stop offset="76%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="fog" cx="50%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#f8fafc" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="42%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <filter id="fblur"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="600" height="900" fill="url(#arsky)"/>
+  <!-- Misty halo -->
+  <ellipse cx="300" cy="410" rx="280" ry="200" fill="url(#fog)"/>
+  <!-- Distant rolling mountains -->
+  <path d="M0,595 Q160,520 340,590 T600,565 L600,900 L0,900 Z" fill="#334155" opacity="0.65"/>
+  <!-- Floating alien pebble shell monolith -->
+  <ellipse cx="300" cy="360" rx="108" ry="215" fill="url(#shell)"/>
+  <!-- Subtle misty cloud bank across bottom of shell -->
+  <ellipse cx="220" cy="540" rx="210" ry="42" fill="#e2e8f0" opacity="0.58" filter="url(#fblur)"/>
+  <ellipse cx="420" cy="565" rx="200" ry="38" fill="#cbd5e1" opacity="0.52" filter="url(#fblur)"/>
+  <!-- Serene circular logogram ring motif -->
+  <circle cx="300" cy="355" r="56" fill="none" stroke="#f8fafc" stroke-width="5" stroke-opacity="0.35" stroke-dasharray="90 12 34 10 60 8"/>
+  <!-- Foreground emerald valley slope -->
+  <path d="M0,695 Q220,645 450,700 T600,680 L600,900 L0,900 Z" fill="#1e293b"/>
+  <path d="M0,765 Q280,715 600,775 L600,900 L0,900 Z" fill="#0f172a"/>
+  <!-- Subtle lone human figure -->
+  <g transform="translate(294,652)" fill="#020617">
+    <circle cx="6" cy="6" r="4"/>
+    <rect x="2" y="11" width="8" height="22" rx="3"/>
+  </g>
+</svg>

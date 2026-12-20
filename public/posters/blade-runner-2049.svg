@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="brbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05131f"/>
+      <stop offset="45%" stop-color="#0f2f45"/>
+      <stop offset="75%" stop-color="#4c1d4b"/>
+      <stop offset="100%" stop-color="#0a0814"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="25%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#05131f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkGlow" cx="78%" cy="38%" r="46%">
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#4c1d4b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="nblur"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="600" height="900" fill="url(#brbg)"/>
+  <circle cx="150" cy="430" r="270" fill="url(#cyanGlow)"/>
+  <circle cx="470" cy="340" r="260" fill="url(#pinkGlow)"/>
+  <!-- Towering cyber skyscrapers -->
+  <g fill="#060c18">
+    <rect x="0" y="180" width="110" height="720"/>
+    <rect x="115" y="290" width="85" height="610"/>
+    <rect x="395" y="240" width="95" height="660"/>
+    <rect x="495" y="140" width="105" height="760"/>
+    <polygon points="220,520 300,320 380,520 380,900 220,900"/>
+  </g>
+  <!-- Neon vertical light strips -->
+  <rect x="92" y="210" width="6" height="290" fill="#22d3ee" opacity="0.85"/>
+  <rect x="190" y="320" width="5" height="220" fill="#f472b6" opacity="0.8"/>
+  <rect x="405" y="260" width="6" height="260" fill="#e879f9" opacity="0.85"/>
+  <rect x="510" y="170" width="5" height="310" fill="#38bdf8" opacity="0.75"/>
+  <!-- Orange smog band -->
+  <rect x="0" y="590" width="600" height="120" fill="#f97316" opacity="0.16" filter="url(#nblur)"/>
+  <!-- Rain-slicked street reflection -->
+  <rect x="0" y="700" width="600" height="200" fill="#050812"/>
+  <rect x="75" y="720" width="40" height="160" fill="#22d3ee" opacity="0.25" filter="url(#nblur)"/>
+  <rect x="415" y="725" width="45" height="150" fill="#e879f9" opacity="0.28" filter="url(#nblur)"/>
+  <!-- Flying spinner headlights -->
+  <ellipse cx="215" cy="480" rx="28" ry="6" fill="#020617"/>
+  <circle cx="232" cy="480" r="3" fill="#fef08a"/>
+  <circle cx="202" cy="481" r="2.5" fill="#fb7185"/>
+  <!-- Lone trench-coat detective silhouette -->
+  <g transform="translate(278,568)" fill="#02040a">
+    <circle cx="22" cy="14" r="10"/>
+    <path d="M2,28 Q22,22 42,28 L52,132 L34,132 L26,95 L18,132 L0,132 Z"/>
+    <!-- Cyan rim highlight -->
+    <path d="M2,28 L-2,132" stroke="#22d3ee" stroke-width="2" opacity="0.65"/>
+    <path d="M42,28 L52,132" stroke="#e879f9" stroke-width="2" opacity="0.65"/>
+  </g>
+</svg>

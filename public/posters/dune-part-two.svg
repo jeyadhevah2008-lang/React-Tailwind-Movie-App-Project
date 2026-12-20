@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b1429"/>
+      <stop offset="32%" stop-color="#6e361c"/>
+      <stop offset="62%" stop-color="#d97706"/>
+      <stop offset="85%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="46%" r="38%">
+      <stop offset="0%" stop-color="#fff7ed" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#fbbf24" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dune1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="55%" stop-color="#78350f"/>
+      <stop offset="100%" stop-color="#291206"/>
+    </linearGradient>
+    <linearGradient id="dune2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="45%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#1c0d07"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <rect width="600" height="900" fill="url(#sky)"/>
+  <!-- Glowing sun -->
+  <circle cx="300" cy="400" r="190" fill="url(#sun)"/>
+  <circle cx="300" cy="390" r="88" fill="#fef3c7" opacity="0.9"/>
+  <!-- Twin moons -->
+  <circle cx="150" cy="185" r="42" fill="#fed7aa" opacity="0.72"/>
+  <circle cx="163" cy="177" r="39" fill="#2c1724" opacity="0.88"/>
+  <circle cx="465" cy="135" r="20" fill="#fde68a" opacity="0.55"/>
+  <!-- Dust haze -->
+  <ellipse cx="300" cy="520" rx="380" ry="70" fill="#fbbf24" opacity="0.22" filter="url(#blur)"/>
+  <!-- Distant dune ridge -->
+  <path d="M0,545 Q170,485 330,540 T600,515 L600,900 L0,900 Z" fill="#9a3412" opacity="0.75"/>
+  <!-- Midground sweeping dune -->
+  <path d="M0,625 Q185,535 370,610 Q500,660 600,595 L600,900 L0,900 Z" fill="url(#dune2)"/>
+  <!-- Dramatic shadow ridge -->
+  <path d="M0,685 Q240,620 420,705 Q525,750 600,720 L600,900 L0,900 Z" fill="url(#dune1)"/>
+  <!-- Foreground dark ridge -->
+  <path d="M0,785 Q210,720 410,795 T600,760 L600,900 L0,900 Z" fill="#180904"/>
+  <!-- Lone Fremen silhouette -->
+  <g transform="translate(292,516)" fill="#180904">
+    <circle cx="8" cy="12" r="7"/>
+    <path d="M0,22 Q8,18 16,22 L24,62 L18,64 L14,48 L12,78 L6,78 L5,50 L-2,66 L-8,62 Z"/>
+    <path d="M12,24 Q30,30 44,44 Q28,38 14,34 Z" opacity="0.9"/>
+    <line x1="-10" y1="74" x2="-4" y2="10" stroke="#180904" stroke-width="2.5"/>
+  </g>
+  <!-- Subtle blue spice dust particles -->
+  <circle cx="110" cy="430" r="2" fill="#fde68a" opacity="0.8"/>
+  <circle cx="480" cy="470" r="1.8" fill="#fef3c7" opacity="0.7"/>
+  <circle cx="230" cy="300" r="1.5" fill="#fde68a" opacity="0.6"/>
+  <circle cx="410" cy="260" r="1.8" fill="#fed7aa" opacity="0.65"/>
+</svg>

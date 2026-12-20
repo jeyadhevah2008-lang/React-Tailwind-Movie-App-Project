@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <radialGradient id="spot" cx="50%" cy="56%" r="52%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.88"/>
+      <stop offset="30%" stop-color="#d97706" stop-opacity="0.48"/>
+      <stop offset="68%" stop-color="#451a03" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#050403" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="40%" stop-color="#d97706"/>
+      <stop offset="78%" stop-color="#78350f"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="wblur"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="600" height="900" fill="#050403"/>
+  <rect width="600" height="900" fill="url(#spot)"/>
+  <!-- Overhead spotlight cone -->
+  <polygon points="215,0 385,0 540,900 60,900" fill="#fef3c7" opacity="0.1" filter="url(#wblur)"/>
+  <!-- Drum cymbal heroic close-up -->
+  <ellipse cx="300" cy="520" rx="225" ry="56" fill="url(#brass)"/>
+  <ellipse cx="300" cy="520" rx="180" ry="44" fill="none" stroke="#451a03" stroke-width="2" opacity="0.35"/>
+  <ellipse cx="300" cy="520" rx="135" ry="33" fill="none" stroke="#fef3c7" stroke-width="1.5" opacity="0.4"/>
+  <ellipse cx="300" cy="516" rx="46" ry="18" fill="#fef08a"/>
+  <circle cx="300" cy="512" r="8" fill="#451a03"/>
+  <!-- Stand rod -->
+  <rect x="295" y="576" width="10" height="324" fill="#1c1917"/>
+  <!-- Dynamic crossed drumsticks in mid-motion -->
+  <line x1="90" y1="280" x2="365" y2="478" stroke="#fde68a" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="370" cy="482" r="9" fill="#fef9c3"/>
+  <line x1="510" y1="265" x2="235" y2="475" stroke="#d97706" stroke-width="12" stroke-linecap="round" opacity="0.88"/>
+  <circle cx="230" cy="479" r="9" fill="#fde68a"/>
+  <!-- Floating dust & sweat sparks -->
+  <circle cx="205" cy="435" r="3.5" fill="#fef9c3" opacity="0.9"/>
+  <circle cx="405" cy="420" r="3" fill="#fde68a" opacity="0.85"/>
+  <circle cx="280" cy="360" r="2.2" fill="#fef08a" opacity="0.75"/>
+  <circle cx="345" cy="315" r="2.8" fill="#fbbf24" opacity="0.8"/>
+  <circle cx="155" cy="390" r="2" fill="#fde68a" opacity="0.7"/>
+  <circle cx="460" cy="395" r="2.4" fill="#fef3c7" opacity="0.75"/>
+</svg>
